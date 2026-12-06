@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="hi" data-lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>श्री कृष्णा डिजिटल लाइब्रेरी | उरुवा, मेजा - प्रयागराज</title>
+    <meta name="description"
+        content="श्री कृष्णा डिजिटल लाइब्रेरी, उरुवा (मेजा - प्रयागराज)। शांत एवं स्वच्छ वातावरण, AC, 24x7 बिजली, हाई-स्पीड वाई-फाई, RO पेयजल और CCTV सुरक्षा। अभी अपनी सीट बुक करें!">
+    <meta name="keywords"
+        content="Digital Library Uruwa, Shree Krishna Digital Library Meja Prayagraj, Library in Uruwa Meja, Study Library Prayagraj, Self Study Center">
+
+    <!-- Open Graph for WhatsApp & Social Sharing -->
+    <meta property="og:title" content="श्री कृष्णा डिजिटल लाइब्रेरी | शांत माहौल, बेहतर पढ़ाई">
+    <meta property="og:description"
+        content="उरुवा, मेजा (प्रयागराज) में आधुनिक सुविधाओं से युक्त डिजिटल लाइब्रेरी। AC, 24x7 पावर बैकअप, हाई-स्पीड Wi-Fi, RO वाटर।">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/hero_study_hall.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;500;600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Rozha+One&family=Yatra+One&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOP ANNOUNCEMENT BAR / SANSKRIT SHLOKA -->
+    <div class="top-announcement">
+        <div class="container announcement-inner">
+            <div class="shloka-text">
+                <span data-i18n="shloka">॥ विद्या ददाति विनयं विनयाद्याति पात्रताम् ।<br class="shloka-mobile-br"> पात्रत्वाद्धनमाप्नोति धनाद्धर्मं ततः सुखम् ॥</span>
+            </div>
+            <div class="top-contact-quick">
+                <span data-i18n="admission_open_badge" class="badge-pulse">🔴 नया सत्र प्रवेश प्रारंभ | Admissions
+                    Open</span>
+                <a href="tel:9598915625" class="top-phone-link"><i class="fa-solid fa-phone"></i> 9598915625</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN NAVIGATION HEADER -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="brand-logo">
+                <div class="logo-symbol">
+                    <span class="krishna-feather">🪶</span>
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <div class="brand-text">
+                    <h1 class="brand-title" data-i18n="brand_title">श्री कृष्णा डिजिटल लाइब्रेरी</h1>
+                    <span class="brand-subtitle" data-i18n="brand_location">उरुवा, मेजा - प्रयागराज</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav_home">होम</a></li>
+                    <li><a href="#facilities" class="nav-link" data-i18n="nav_facilities">सुविधाएँ</a></li>
+                    <li><a href="#exams" class="nav-link" data-i18n="nav_exams">परीक्षाएँ</a></li>
+                    <li><a href="#timings" class="nav-link" data-i18n="nav_timings">समय व शिफ्ट</a></li>
+                    <li><a href="#booking" class="nav-link" data-i18n="nav_booking">सीट बुकिंग</a></li>
+                    <li><a href="#rules" class="nav-link" data-i18n="nav_rules">नियम</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav_contact">संपर्क व पता</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Action Controls -->
+            <div class="header-actions">
+                <!-- Language Switcher Button -->
+                <div class="lang-switch-wrap">
+                    <button id="langToggleBtn" class="lang-toggle-btn" aria-label="Toggle Language"
+                        title="भाषा बदलें / Change Language">
+                        <span class="lang-flag">🌐</span>
+                        <span id="langCurrentText" class="lang-name">English</span>
+                    </button>
+                </div>
+
+                <!-- Call CTA -->
+                <a href="tel:9598915625" class="btn btn-call-sm">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span data-i18n="call_now_btn">कॉल करें</span>
+                </a>
+
+                <!-- Mobile Hamburger Toggle -->
+                <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Open Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+
+                <div class="hero-badge">
+                    <span data-i18n="hero_tagline_top">पढ़ो... बढ़ो... सफल बनो...</span>
+                </div>
+
+                <h2 class="hero-heading">
+                    <span class="highlight-gold" data-i18n="hero_title_highlight">शांत माहौल,</span>
+                    <span data-i18n="hero_title_main">बेहतर पढ़ाई</span>
+                </h2>
+
+                <p class="hero-subtext" data-i18n="hero_subtext">
+                    "आपके उज्ज्वल भविष्य के लिए समर्पित" — गांव में शहर जैसी अत्याधुनिक डिजिटल अध्ययन सुविधा। प्रतियोगी
+                    परीक्षाओं की एकाग्रता से तैयारी के लिए आपका सबसे भरोसेमंद केंद्र।
+                </p>
+
+                <!-- Hero Quick Feature Pills -->
+                <div class="hero-feature-tags">
+                    <span class="feature-tag"><i class="fa-solid fa-wifi"></i> <span data-i18n="tag_wifi">हाई-स्पीड
+                            Wi-Fi</span></span>
+                    <span class="feature-tag"><i class="fa-solid fa-snowflake"></i> <span data-i18n="tag_ac">AC / कूलर
+                            की सुविधा</span></span>
+                    <span class="feature-tag"><i class="fa-solid fa-bolt"></i> <span data-i18n="tag_power">24x7 बिजली
+                            बैकअप</span></span>
+                    <span class="feature-tag"><i class="fa-solid fa-glass-water-droplet"></i> <span
+                            data-i18n="tag_ro">RO शीतल पेयजल</span></span>
+                    <span class="feature-tag"><i class="fa-solid fa-video"></i> <span data-i18n="tag_cctv">CCTV
+                            सुरक्षा</span></span>
+                </div>
+
+                <!-- Hero Action Buttons -->
+                <div class="hero-cta-group">
+                    <a href="#booking" class="btn btn-primary btn-lg">
+                        <i class="fa-solid fa-chair"></i>
+                        <span data-i18n="hero_btn_book">सीट आरक्षित करें</span>
+                    </a>
+
+                    <a href="https://wa.me/919598915625?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A4%BE%20%E0%A4%A1%E0%A4%BF%E0%A4%9F%E0%A4%BF%E0%A4%9F%E0%A4%B2%20%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%80,%20%E0%A4%AE%E0%A5%81%E0%A4%98%E0%A5%87%20%E0%A4%B8%E0%A5%80%E0%A4%9F%20%E0%A4%B5%20%E0%A4%AB%E0%A5%80%E0%A4%B8%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span data-i18n="hero_btn_whatsapp">WhatsApp पर पूछताछ करें</span>
+                    </a>
+                </div>
+
+                <!-- Proprietor & Direct Call Strip -->
+                <div class="proprietor-strip">
+                    <div class="prop-info">
+                        <span class="prop-label" data-i18n="proprietor_label">संस्थापक / संचालक:</span>
+                        <strong class="prop-name" data-i18n="proprietor_name">प्रो. करन शुक्ला</strong>
+                    </div>
+                    <div class="prop-phones">
+                        <a href="tel:9598915625" class="phone-chip"><i class="fa-solid fa-phone"></i> 9598915625</a>
+                        <a href="tel:9700120423" class="phone-chip"><i class="fa-solid fa-phone"></i> 9700120423</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Hero Image & Showcase Card -->
+            <div class="hero-visual">
+                <div class="visual-card-wrapper">
+                    <div class="main-visual-card">
+                        <img src="assets/hero_study_hall.jpg" alt="Shree Krishna Digital Library Study Hall"
+                            class="hero-main-img" id="heroImg">
+                        <div class="visual-card-badge">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <div>
+                                <h4 data-i18n="badge_study_today">Study Today</h4>
+                                <p data-i18n="badge_success_tomorrow">Success Tomorrow</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Mini Card -->
+                    <div class="floating-stat-card">
+                        <div class="stat-icon-wrap">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <div>
+                            <span class="stat-title" data-i18n="target_goal_badge">सपनों को दें सही दिशा</span>
+                            <span class="stat-subtitle" data-i18n="target_goal_sub">100% शांति एवं एकाग्रता</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUICK HIGHLIGHTS RIBBON -->
+    <section class="highlights-ribbon">
+        <div class="container ribbon-grid">
+            <div class="ribbon-item">
+                <div class="ribbon-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="ribbon-text">
+                    <h4 data-i18n="ribbon_safe_title">सुरक्षित एवं अनुशासित</h4>
+                    <p data-i18n="ribbon_safe_desc">CCTV निगरानी व शांत वातावरण</p>
+                </div>
+            </div>
+            <div class="ribbon-item">
+                <div class="ribbon-icon"><i class="fa-solid fa-plug-circle-bolt"></i></div>
+                <div class="ribbon-text">
+                    <h4 data-i18n="ribbon_power_title">24x7 बिजली सुविधा</h4>
+                    <p data-i18n="ribbon_power_desc">बिना किसी रुकावट के निरंतर पढ़ाई</p>
+                </div>
+            </div>
+            <div class="ribbon-item">
+                <div class="ribbon-icon"><i class="fa-solid fa-newspaper"></i></div>
+                <div class="ribbon-text">
+                    <h4 data-i18n="ribbon_news_title">दैनिक समाचार पत्र</h4>
+                    <p data-i18n="ribbon_news_desc">करेंट अफेयर्स और मासिक पत्रिकाएँ</p>
+                </div>
+            </div>
+            <div class="ribbon-item">
+                <div class="ribbon-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="ribbon-text">
+                    <h4 data-i18n="ribbon_loc_title">उरुवा, मेजा में स्थित</h4>
+                    <p data-i18n="ribbon_loc_desc">श्री मंडप गेस्ट हाउस के बगल</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FACILITIES SECTION -->
+    <section class="facilities-section" id="facilities">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="fac_badge">सर्वोत्तम सुविधाएँ</span>
+                <h2 class="section-title" data-i18n="fac_title">हमारी आधुनिक सुविधाएँ</h2>
+                <p class="section-subtitle" data-i18n="fac_subtitle">
+                    विद्यार्थियों की हर जरूरत को ध्यान में रखकर तैयार किया गया एक आदर्श अध्ययन केंद्र
+                </p>
+                <div class="decorative-line"></div>
+            </div>
+
+            <div class="facilities-grid">
+                <!-- Facility 1 -->
+                <div class="facility-card">
+                    <div class="fac-icon-box bg-blue">
+                        <i class="fa-solid fa-volume-xmark"></i>
+                    </div>
+                    <h3 class="fac-card-title" data-i18n="f1_title">शांत एवं स्वच्छ वातावरण</h3>
+                    <p class="fac-card-desc" data-i18n="f1_desc">
+                        शोर-शराबे से पूरी तरह दूर, साफ-सुथरा और पिन-ड्रॉप साइलेंस वाला वातावरण ताकि आप बिना किसी भटकाव
+                        के घंटों ध्यान लगा सकें।
+                    </p>
+                </div>
+
+                <!-- Facility 2 -->
+                <div class="facility-card">
+                    <div class="fac-icon-box bg-cyan">
+                        <i class="fa-solid fa-snowflake"></i>
+                    </div>
+                    <h3 class="fac-card-title" data-i18n="f2_title">AC / कूलर की सुविधा</h3>
+                    <p class="fac-card-desc" data-i18n="f2_desc">
+                        गर्मी व उमस से राहत के लिए उच्च क्षमता वाले एयर कंडीशनर (AC) और कूलर्स की व्यवस्था, जो अध्ययन को
+                        आरामदायक बनाते हैं।
+                    </p>
+                </div>
+
+                <!-- Facility 3 -->
+                <div class="facility-card">
+                    <div class="fac-icon-box bg-teal">
+                        <i class="fa-solid fa-bottle-water"></i>
+                    </div>
+                    <h3 class="fac-card-title" data-i18n="f3_title">स्वस्थ पेयजल (RO Water)</h3>
+                    <p class="fac-card-desc" data-i18n="f3_desc">
+                        विद्यार्थियों के उत्तम स्वास्थ्य के लिए 100% शुद्ध और स्वच्छ RO प्यूरीफाइड ठंडा एवं सामान्य पीने
+                        का पानी उपलब्ध।
+                    </p>
+                </div>
+
+                <!-- Facility 4 -->
+                <div class="facility-card">
+                    <div class="fac-icon-box bg-amber">
+                        <i class="fa-solid fa-bolt-lightning"></i>
+                    </div>
+                    <h3 class="fac-card-title" data-i18n="f4_title">24x7 बिजली की सुविधा</h3>
+                    <p class="fac-card-desc" data-i18n="f4_desc">
+                        गांव में बिजली कटौती की चिंता खत्म! भारी क्षमता वाले इन्वर्टर व जनरेटर बैकअप से दिन-रात बिना
+                        रुकावट बिजली उपलब्ध।
+                    </p>
+                </div>
+
+                <!-- Facility 5 -->
+                <div class="facility-card">
+                    <div class="fac-icon-box bg-indigo">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <h3 class="fac-card-title" data-i18n="f5_title">Wi-Fi (High Speed)</h3>
+                    <p class="fac-card-desc" data-i18n="f5_desc">
+                        ऑनलाइन वीडियो लेक्चर्स, टेस्ट सीरीज, पीडीएफ डाउनलोडिंग और ई-बुक्स के लिए अनलिमिटेड अल्ट्रा
+                        हाई-स्पीड ऑप्टिकल फाइबर इंटरनेट।
+                    </p>
+                </div>
+
+                <!-- Facility 6 -->
+                <div class="facility-card">
+                    <div class="fac-icon-box bg-rose">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3 class="fac-card-title" data-i18n="f6_title">CCTV कैमरा निगरानी</h3>
+                    <p class="fac-card-desc" data-i18n="f6_desc">
+                        छात्र-छात्राओं की पूर्ण सुरक्षा और अनुशासन के लिए 24 घंटे उच्च-रिज़ॉल्यूशन सीसीटीवी कैमरों
+                        द्वारा सतत निगरानी।
+                    </p>
+                </div>
+
+                <!-- Facility 7 -->
+                <div class="facility-card">
+                    <div class="fac-icon-box bg-emerald">
+                        <i class="fa-solid fa-newspaper"></i>
+                    </div>
+                    <h3 class="fac-card-title" data-i18n="f7_title">Daily Newspaper & Magazine</h3>
+                    <p class="fac-card-desc" data-i18n="f7_desc">
+                        दैनिक हिंदी एवं अंग्रेजी समाचार पत्र, समसामयिकी (करेंट अफेयर्स) पत्रिकाएँ और सामान्य ज्ञान की
+                        उपयोगी सामग्री।
+                    </p>
+                </div>
+
+                <!-- Facility 8 -->
+                <div class="facility-card">
+                    <div class="fac-icon-box bg-purple">
+                        <i class="fa-solid fa-users-rectangle"></i>
+                    </div>
+                    <h3 class="fac-card-title" data-i18n="f8_title">Separate Cabin / Group Study</h3>
+                    <p class="fac-card-desc" data-i18n="f8_desc">
+                        आरामदायक व्यक्तिगत केबिन (पर्सनल डेस्क, चार्जिंग पॉइंट व लाइट) के साथ-साथ विचार-विमर्श के लिए
+                        अलग ग्रुप स्टडी एरिया।
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXAMS PREPARATION SECTION -->
+    <section class="exams-section" id="exams">
+        <div class="container">
+            <div class="exams-banner">
+                <div class="exams-content">
+                    <span class="badge-gold" data-i18n="exams_badge">लक्ष्य आपका, समर्पण हमारा</span>
+                    <h2 class="exams-title" data-i18n="exams_title">सभी प्रतियोगी परीक्षाओं के लिए उत्तम स्थान</h2>
+                    <p class="exams-desc" data-i18n="exams_desc">
+                        चाहे आप केंद्र या राज्य स्तरीय सिविल सेवा, पुलिस, रेलवे, बैंकिंग या स्कूली बोर्ड की तैयारी कर
+                        रहे हों, हमारी लाइब्रेरी आपको सफलता तक पहुँचाने वाला एकाग्र वातावरण देती है।
+                    </p>
+
+                    <div class="exam-badges-list">
+                        <span class="exam-pill"><i class="fa-solid fa-award"></i> UPSC / UPPSC</span>
+                        <span class="exam-pill"><i class="fa-solid fa-landmark"></i> SSC (CGL / CHSL / MTS / GD)</span>
+                        <span class="exam-pill"><i class="fa-solid fa-building-columns"></i> BANK (PO / Clerk /
+                            RRB)</span>
+                        <span class="exam-pill"><i class="fa-solid fa-train"></i> RAILWAY (NTPC / Group D)</span>
+                        <span class="exam-pill"><i class="fa-solid fa-person-military-pointing"></i> POLICE (UP Police /
+                            SI / Constable)</span>
+                        <span class="exam-pill"><i class="fa-solid fa-chalkboard-user"></i> TEACHING (TET / CTET /
+                            STET)</span>
+                        <span class="exam-pill"><i class="fa-solid fa-user-doctor"></i> NEET / JEE / CUET</span>
+                        <span class="exam-pill"><i class="fa-solid fa-book"></i> Class 10th / 12th & Degree Exams</span>
+                    </div>
+
+                    <div class="exams-callout">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <span data-i18n="exam_callout_quote">"सफलता पाने का कोई शॉर्टकट नहीं होता, केवल निरंतर एकाग्र
+                            अध्ययन ही आपकी मंज़िल आसान बनाता है।"</span>
+                    </div>
+                </div>
+
+                <div class="exams-image-box">
+                    <img src="assets/student_cubicle.jpg" alt="Student Studying in Cubicle" class="exams-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHIFTS & TIMINGS SECTION -->
+    <section class="timings-section" id="timings">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="timing_badge">सुविधानुसार स्लॉट</span>
+                <h2 class="section-title" data-i18n="timing_title">समय एवं शिफ्ट विवरण</h2>
+                <p class="section-subtitle" data-i18n="timing_subtitle">
+                    अपनी दिनचर्या और अध्ययन की जरूरत के अनुसार पसंदीदा शिफ्ट का चयन करें
+                </p>
+                <div class="decorative-line"></div>
+            </div>
+
+            <div class="shifts-grid">
+                <!-- Shift 1 -->
+                <div class="shift-card">
+                    <div class="shift-header morning">
+                        <div class="shift-icon"><i class="fa-solid fa-sun"></i></div>
+                        <h3 data-i18n="s1_name">सुबह की शिफ्ट (Morning Shift)</h3>
+                        <span class="shift-duration" data-i18n="s1_hours">6 घंटे / प्रतिदिन</span>
+                    </div>
+                    <div class="shift-body">
+                        <div class="shift-time">
+                            <i class="fa-regular fa-clock"></i>
+                            <span data-i18n="s1_time">प्रातः 06:00 AM से दोपहर 12:00 PM</span>
+                        </div>
+                        <ul class="shift-features">
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_fresh">ताज़ा दिमाग और शांत
+                                    वातावरण</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_wifi">हाई-स्पीड Wi-Fi व
+                                    पावर बैकअप</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_news">सुबह के ताज़ा समाचार
+                                    पत्र</span></li>
+                        </ul>
+                        <button class="btn btn-outline-shift select-shift-btn"
+                            data-shift="Morning (06:00 AM - 12:00 PM)" data-i18n="btn_select_shift">
+                            यह शिफ्ट चुनें
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Shift 2 -->
+                <div class="shift-card">
+                    <div class="shift-header afternoon">
+                        <div class="shift-icon"><i class="fa-solid fa-cloud-sun"></i></div>
+                        <h3 data-i18n="s2_name">दोपहर की शिफ्ट (Afternoon Shift)</h3>
+                        <span class="shift-duration" data-i18n="s2_hours">6 घंटे / प्रतिदिन</span>
+                    </div>
+                    <div class="shift-body">
+                        <div class="shift-time">
+                            <i class="fa-regular fa-clock"></i>
+                            <span data-i18n="s2_time">दोपहर 12:00 PM से शाम 06:00 PM</span>
+                        </div>
+                        <ul class="shift-features">
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_ac">पूरी तरह AC वातानुकूलित
+                                    वातावरण</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_desk">व्यक्तिगत डेस्क व
+                                    चार्जिंग सॉकेट</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_ro">RO शीतल स्वच्छ
+                                    पेयजल</span></li>
+                        </ul>
+                        <button class="btn btn-outline-shift select-shift-btn"
+                            data-shift="Afternoon (12:00 PM - 06:00 PM)" data-i18n="btn_select_shift">
+                            यह शिफ्ट चुनें
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Shift 3 - Full Day Featured -->
+                <div class="shift-card popular">
+                    <div class="popular-ribbon" data-i18n="ribbon_best_value">सबसे लोकप्रिय | Best Value</div>
+                    <div class="shift-header fullday">
+                        <div class="shift-icon"><i class="fa-solid fa-crown"></i></div>
+                        <h3 data-i18n="s3_name">पूरा दिन (Full Day Pass)</h3>
+                        <span class="shift-duration" data-i18n="s3_hours">14-16 घंटे / असीमित</span>
+                    </div>
+                    <div class="shift-body">
+                        <div class="shift-time">
+                            <i class="fa-regular fa-clock"></i>
+                            <span data-i18n="s3_time">सुबह 06:00 AM से रात्रि 10:00 PM</span>
+                        </div>
+                        <ul class="shift-features">
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_reserved">फिक्स्ड आरक्षित
+                                    व्यक्तिगत सीट</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_unlimited">असीमित हाई-स्पीड
+                                    इंटरनेट</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_lockers">किताबें रखने की
+                                    विशेष सुविधा</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_allaccess">सभी सुविधाओं का
+                                    पूर्ण उपयोग</span></li>
+                        </ul>
+                        <button class="btn btn-primary select-shift-btn" data-shift="Full Day (06:00 AM - 10:00 PM)"
+                            data-i18n="btn_select_shift_gold">
+                            फुल डे सीट बुक करें
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Shift 4 -->
+                <div class="shift-card">
+                    <div class="shift-header evening">
+                        <div class="shift-icon"><i class="fa-solid fa-moon"></i></div>
+                        <h3 data-i18n="s4_name">शाम / रात्रि शिफ्ट (Evening Shift)</h3>
+                        <span class="shift-duration" data-i18n="s4_hours">5-6 घंटे / लचीला</span>
+                    </div>
+                    <div class="shift-body">
+                        <div class="shift-time">
+                            <i class="fa-regular fa-clock"></i>
+                            <span data-i18n="s4_time">शाम 05:00 PM से रात्रि 10:00 PM+</span>
+                        </div>
+                        <ul class="shift-features">
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_college">कॉलेज व काम के बाद
+                                    सर्वोत्तम समय</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_peace">अत्यधिक शांत व
+                                    एकाग्र माहौल</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span data-i18n="sf_cctv">सुरक्षित वातावरण एवं
+                                    CCTV निगरानी</span></li>
+                        </ul>
+                        <button class="btn btn-outline-shift select-shift-btn"
+                            data-shift="Evening/Night (05:00 PM - 10:00 PM)" data-i18n="btn_select_shift">
+                            यह शिफ्ट चुनें
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pricing / Direct inquiry banner -->
+            <div class="fee-inquiry-box">
+                <div class="fee-text">
+                    <h4 data-i18n="fee_banner_title">🏷️ किफायती मासिक शुल्क व विशेष रियायत</h4>
+                    <p data-i18n="fee_banner_desc">गांव के छात्र-छात्राओं के हित को ध्यान में रखते हुए बेहद न्यूनतम एवं
+                        वाजिब शुल्क रखा गया है। विस्तृत फीस और डेमो क्लास के लिए अभी संपर्क करें।</p>
+                </div>
+                <div class="fee-actions">
+                    <a href="tel:9598915625" class="btn btn-fee-call"><i class="fa-solid fa-phone"></i> 9598915625</a>
+                    <a href="#booking" class="btn btn-fee-book" data-i18n="btn_inquire_fee">फीस जानकारी व सीट बुक</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADMISSION & SEAT BOOKING FORM (WHATSAPP INTEGRATED) -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+
+                <!-- Left Info Side -->
+                <div class="booking-info-side">
+                    <span class="section-badge badge-light" data-i18n="book_badge">ऑनलाइन सीट आरक्षण</span>
+                    <h2 class="booking-main-title" data-i18n="book_title">लाइब्रेरी में अपनी सीट बुक करें</h2>
+                    <p class="booking-lead" data-i18n="book_lead">
+                        सीटें सीमित हैं! पहले आओ, पहले पाओ के आधार पर प्रवेश दिया जा रहा है। नीचे दिया गया फॉर्म भरें और
+                        1-क्लिक में WhatsApp पर अपनी सीट आरक्षित कराएं।
+                    </p>
+
+                    <div class="booking-perks">
+                        <div class="perk-item">
+                            <i class="fa-solid fa-check-double"></i>
+                            <div>
+                                <strong data-i18n="perk1_title">निःशुल्क डेमो / 1 दिन का ट्रायल</strong>
+                                <p data-i18n="perk1_desc">आकर लाइब्रेरी का वातावरण देखें और अनुभव करें।</p>
+                            </div>
+                        </div>
+                        <div class="perk-item">
+                            <i class="fa-solid fa-bolt"></i>
+                            <div>
+                                <strong data-i18n="perk2_title">तुरंत कन्फर्मेशन</strong>
+                                <p data-i18n="perk2_desc">WhatsApp संदेश भेजते ही संचालक द्वारा तुरंत पुष्टि।</p>
+                            </div>
+                        </div>
+                        <div class="perk-item">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                            <div>
+                                <strong data-i18n="perk3_title">उचित मार्गदर्शन</strong>
+                                <p data-i18n="perk3_desc">शांत व प्रेरक वातावरण में अध्ययन का संकल्प।</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct Help Box -->
+                    <div class="direct-help-box">
+                        <p data-i18n="direct_help_text">किसी भी सहायता या प्रश्न के लिए सीधे बात करें:</p>
+                        <div class="direct-help-contacts">
+                            <a href="tel:9598915625"><i class="fa-solid fa-phone"></i> 9598915625</a>
+                            <a href="tel:9700120423"><i class="fa-solid fa-phone"></i> 9700120423</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Form Side -->
+                <div class="booking-form-side">
+                    <div class="form-card">
+                        <div class="form-header">
+                            <h3 data-i18n="form_title">प्रवेश / सीट पूछताछ फॉर्म</h3>
+                            <p data-i18n="form_subtitle">विवरण भरें और सीधे WhatsApp पर भेजें</p>
+                        </div>
+
+                        <form id="seatBookingForm" class="seat-form">
+                            <!-- Student Name -->
+                            <div class="form-group">
+                                <label for="studentName" data-i18n="form_name_label">आपका पूरा नाम (Full Name) *</label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-user"></i>
+                                    <input type="text" id="studentName" placeholder="उदा. अमन कुमार" required>
+                                </div>
+                            </div>
+
+                            <!-- Mobile Number -->
+                            <div class="form-group">
+                                <label for="studentPhone" data-i18n="form_phone_label">मोबाइल नंबर (Mobile / WhatsApp
+                                    No.) *</label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input type="tel" id="studentPhone" placeholder="10 अंकों का मोबाइल नंबर"
+                                        pattern="[0-9]{10}" maxlength="10" required>
+                                </div>
+                            </div>
+
+                            <!-- Village / Address -->
+                            <div class="form-group">
+                                <label for="studentVillage" data-i18n="form_village_label">गांव / निवास स्थान (Village /
+                                    Area) *</label>
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <input type="text" id="studentVillage" placeholder="उदा. उरुवा / मेजा / कोहड़ार"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <!-- Preferred Shift -->
+                                <div class="form-group">
+                                    <label for="shiftSelect" data-i18n="form_shift_label">पसंदीदा शिफ्ट (Preferred
+                                        Shift) *</label>
+                                    <div class="input-with-icon">
+                                        <i class="fa-regular fa-clock"></i>
+                                        <select id="shiftSelect" required>
+                                            <option value="" disabled selected data-i18n="opt_select_shift">-- शिफ्ट
+                                                चुनें --</option>
+                                            <option value="Morning (06:00 AM - 12:00 PM)" data-i18n="opt_morning">सुबह
+                                                की शिफ्ट (06 AM - 12 PM)</option>
+                                            <option value="Afternoon (12:00 PM - 06:00 PM)" data-i18n="opt_afternoon">
+                                                दोपहर की शिफ्ट (12 PM - 06 PM)</option>
+                                            <option value="Full Day (06:00 AM - 10:00 PM)" data-i18n="opt_fullday">फुल
+                                                डे शिफ्ट (06 AM - 10 PM)</option>
+                                            <option value="Evening (05:00 PM - 10:00 PM)" data-i18n="opt_evening">शाम की
+                                                शिफ्ट (05 PM - 10 PM)</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <!-- Target Exam -->
+                                <div class="form-group">
+                                    <label for="examTarget" data-i18n="form_exam_label">तैयारी का विषय / परीक्षा
+                                        *</label>
+                                    <div class="input-with-icon">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                        <select id="examTarget" required>
+                                            <option value="" disabled selected data-i18n="opt_select_exam">-- परीक्षा
+                                                चुनें --</option>
+                                            <option value="UP Police / Constable / SI">UP Police / SI / Constable
+                                            </option>
+                                            <option value="SSC (CGL, CHSL, MTS, GD)">SSC (CGL / CHSL / MTS / GD)
+                                            </option>
+                                            <option value="Railway (NTPC / Group D)">Railway (NTPC / Group D)</option>
+                                            <option value="Banking (PO / Clerk)">Banking (PO / Clerk)</option>
+                                            <option value="UPSC / UPPSC Civil Services">UPSC / UPPSC State PCS</option>
+                                            <option value="TET / CTET / Teaching">Teaching (TET / CTET)</option>
+                                            <option value="10th / 12th Board / College">10th / 12th Board / College
+                                            </option>
+                                            <option value="Other Self Study">अन्य (Other Exam / Self Study)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Submit to WhatsApp Button -->
+                            <button type="submit" class="btn btn-whatsapp-submit">
+                                <i class="fa-brands fa-whatsapp"></i>
+                                <span data-i18n="form_submit_btn">WhatsApp पर सीट बुक करें</span>
+                            </button>
+
+                            <p class="form-disclaimer" data-i18n="form_disclaimer">
+                                🔒 बटन दबाते ही यह विवरण सीधे संचालक प्रो. करन शुक्ला जी को WhatsApp पर प्रेषित हो
+                                जाएगा।
+                            </p>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LIBRARY RULES & CODE OF CONDUCT -->
+    <section class="rules-section" id="rules">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="rules_badge">अनुशासन एवं व्यवस्था</span>
+                <h2 class="section-title" data-i18n="rules_title">लाइब्रेरी के सामान्य नियम व निर्देश</h2>
+                <p class="section-subtitle" data-i18n="rules_subtitle">
+                    सभी विद्यार्थियों की शांति और सुचारू अध्ययन के लिए इन नियमों का पालन अनिवार्य है
+                </p>
+                <div class="decorative-line"></div>
+            </div>
+
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <div class="rule-num">1</div>
+                    <div class="rule-content">
+                        <h4 data-i18n="r1_title">पूर्ण शांति (Strict Silence)</h4>
+                        <p data-i18n="r1_desc">लाइब्रेरी हॉल के अंदर बातचीत, शोर या किसी भी प्रकार का व्यवधान पूरी तरह
+                            वर्जित है।</p>
+                    </div>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-num">2</div>
+                    <div class="rule-content">
+                        <h4 data-i18n="r2_title">मोबाइल साइलेंट मोड पर रखें</h4>
+                        <p data-i18n="r2_desc">लाइब्रेरी में प्रवेश करते ही मोबाइल को साइलेंट/वाइब्रेशन पर रखें। कॉल पर
+                            बात केवल हॉल के बाहर करें।</p>
+                    </div>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-num">3</div>
+                    <div class="rule-content">
+                        <h4 data-i18n="r3_title">निर्धारित सीट व समय का पालन</h4>
+                        <p data-i18n="r3_desc">आपको आवंटित सीट और चुनी गई शिफ्ट के समय का सम्मान करें ताकि अन्य
+                            विद्यार्थियों को असुविधा न हो।</p>
+                    </div>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-num">4</div>
+                    <div class="rule-content">
+                        <h4 data-i18n="r4_title">स्वच्छता एवं संपदा की सुरक्षा</h4>
+                        <p data-i18n="r4_desc">डेस्क, कुर्सियों और लाइब्रेरी की संपत्ति को साफ रखें। कचरा केवल डस्टबिन
+                            में ही डालें।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="faq_badge">जिज्ञासा समाधान</span>
+                <h2 class="section-title" data-i18n="faq_title">अक्सर पूछे जाने वाले प्रश्न (FAQ)</h2>
+                <div class="decorative-line"></div>
+            </div>
+
+            <div class="faq-accordion-wrap">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-i18n="q1">1. क्या लाइब्रेरी में 1 दिन का फ्री डेमो या ट्रायल उपलब्ध है?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-i18n="a1">जी हाँ! कोई भी नया विद्यार्थी लाइब्रेरी आकर माहौल देख सकता है और 1 दिन का
+                            ट्रायल ले सकता है ताकि वह पूरी तरह संतुष्ट होकर प्रवेश ले।</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-i18n="q2">2. क्या छात्राओं (Girls) के लिए सुरक्षित एवं अनुकूल माहौल है?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-i18n="a2">बिल्कुल! लाइब्रेरी में 24 घंटे उच्च गुणवत्ता वाले CCTV कैमरों की निगरानी और
+                            कड़े अनुशासन का पालन होता है। छात्राओं के लिए पूर्णतः सुरक्षित और सहज वातावरण उपलब्ध है।</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-i18n="q3">3. बिजली कटौती (Power Cut) के समय क्या व्यवस्था है?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-i18n="a3">हमारी लाइब्रेरी में 24x7 बिजली बैकअप (इन्वर्टर व जनरेटर) उपलब्ध है, जिससे
+                            लाइट, पंखे, वाई-फाई और चार्जिंग कभी बंद नहीं होती।</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-i18n="q4">4. क्या मैं अपनी किताबें या लैपटॉप डेस्क पर छोड़ सकता हूँ?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-i18n="a4">फुल-डे (Full Day) आरक्षित सीट धारकों के लिए किताबें रखने की विशेष सुविधा
+                            उपलब्ध है। कीमती सामान अपने साथ रखने की सलाह दी जाती है।</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span data-i18n="q5">5. प्रवेश के लिए किन दस्तावेजों की आवश्यकता होती है?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-i18n="a5">प्रवेश के समय एक पहचान पत्र (आधार कार्ड की फोटोकॉपी), 1 पासपोर्ट साइज फोटो और
+                            मोबाइल नंबर आवश्यक है।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & LOCATION SECTION -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge" data-i18n="contact_badge">पहुँच व संपर्क</span>
+                <h2 class="section-title" data-i18n="contact_title">हमारा पता एवं संपर्क विवरण</h2>
+                <p class="section-subtitle" data-i18n="contact_subtitle">
+                    श्री कृष्णा डिजिटल लाइब्रेरी, उरुवा - मेजा, प्रयागराज
+                </p>
+                <div class="decorative-line"></div>
+            </div>
+
+            <div class="contact-grid">
+
+                <!-- Address Card -->
+                <div class="contact-card">
+                    <div class="contact-icon bg-blue">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3 data-i18n="addr_title">पुस्तकालय का पता (Address)</h3>
+                    <p class="contact-highlight-text" data-i18n="addr_full">
+                        <strong>उरुवा (श्री मंडप गेस्ट हाउस के बगल)</strong>,<br>
+                        मेजा - प्रयागराज, उत्तर प्रदेश
+                    </p>
+                    <a href="https://maps.app.goo.gl/iiZG3D2ogFPyn6Bv7" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-map">
+                        <i class="fa-solid fa-diamond-turn-right"></i>
+                        <span data-i18n="btn_google_map">Google Maps पर रास्ता देखें</span>
+                    </a>
+                </div>
+
+                <!-- Phone Numbers Card -->
+                <div class="contact-card">
+                    <div class="contact-icon bg-emerald">
+                        <i class="fa-solid fa-phone-volume"></i>
+                    </div>
+                    <h3 data-i18n="phone_title">सीधा फोन संपर्क (Direct Calls)</h3>
+                    <p data-i18n="phone_sub">किसी भी जानकारी या सीट कन्फर्मेशन के लिए कॉल करें:</p>
+                    <div class="phone-buttons-list">
+                        <a href="tel:9598915625" class="phone-cta-button">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <span>प्रो. करन शुक्ला</span>
+                                <strong>9598915625</strong>
+                            </div>
+                        </a>
+                        <a href="tel:9700120423" class="phone-cta-button">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <span>हेल्पलाइन नंबर</span>
+                                <strong>9700120423</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- WhatsApp Quick Chat Card -->
+                <div class="contact-card">
+                    <div class="contact-icon bg-teal">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h3 data-i18n="wa_title">WhatsApp सहायता (24x7)</h3>
+                    <p data-i18n="wa_sub">तुरंत संदेश भेजकर शुल्क व सीट उपलब्धता जानें:</p>
+                    <a href="https://wa.me/919598915625?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A4%BE%20%E0%A4%A1%E0%A4%BF%E0%A4%9F%E0%A4%BF%E0%A4%9F%E0%A4%B2%20%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%80,%20%E0%A4%AE%E0%A5%81%E0%A4%98%E0%A5%87%20%E0%A4%8F%E0%A4%A1%E0%A4%AE%E0%A4%BF%E0%A4%B6%E0%A4%A8%20%E0%A4%95%E0%A5%80%20%E0%A4%9C%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp w-100">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span data-i18n="btn_direct_wa">WhatsApp पर चैट शुरू करें</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <h3 data-i18n="brand_title">श्री कृष्णा डिजिटल लाइब्रेरी</h3>
+                    </div>
+                    <p class="footer-motto" data-i18n="footer_motto">
+                        "पढ़ो... बढ़ो... सफल बनो..." — आपके उज्ज्वल भविष्य और परीक्षा में सफलता का विश्वसनीय साथी।
+                    </p>
+                    <p class="footer-proprietor">
+                        <i class="fa-solid fa-user-tie"></i> <span data-i18n="proprietor_label">संस्थापक:</span> <strong
+                            data-i18n="proprietor_name">प्रो. करन शुक्ला</strong>
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4 data-i18n="footer_quick_links">त्वरित लिंक</h4>
+                    <ul>
+                        <li><a href="#home" data-i18n="nav_home">होम</a></li>
+                        <li><a href="#facilities" data-i18n="nav_facilities">सुविधाएँ</a></li>
+                        <li><a href="#timings" data-i18n="nav_timings">शिफ्ट व समय</a></li>
+                        <li><a href="#booking" data-i18n="nav_booking">सीट बुकिंग</a></li>
+                        <li><a href="#rules" data-i18n="nav_rules">नियम</a></li>
+                        <li><a href="#contact" data-i18n="nav_contact">संपर्क</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact-info">
+                    <h4 data-i18n="footer_reach_us">संपर्क करें</h4>
+                    <p><i class="fa-solid fa-location-dot"></i> <span data-i18n="footer_address">उरुवा (श्री मंडप गेस्ट
+                            हाउस के बगल), मेजा - प्रयागराज</span></p>
+                    <p><i class="fa-solid fa-phone"></i> <a href="tel:9598915625">9598915625</a> / <a
+                            href="tel:9700120423">9700120423</a></p>
+                    <p><i class="fa-solid fa-clock"></i> <span data-i18n="footer_hours">समय: प्रातः 06:00 AM से रात्रि
+                            10:00 PM (सातों दिन)</span></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 <span data-i18n="brand_title">श्री कृष्णा डिजिटल लाइब्रेरी</span> (उरुवा, मेजा). All Rights
+                    Reserved.</p>
+                <p class="footer-dev-credit">उरुवा एवं मेजा के विद्यार्थियों के उज्ज्वल भविष्य के लिए समर्पित 🇮🇳</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY MOBILE QUICK-ACTION BAR -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:9598915625" class="mobile-action-btn call-action">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span data-i18n="mob_call">कॉल करें</span>
+        </a>
+        <a href="https://wa.me/919598915625?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A4%BE%20%E0%A4%A1%E0%A4%BF%E0%A4%9F%E0%A4%BF%E0%A4%9F%E0%A4%B2%20%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%80,%20%E0%A4%AE%E0%A5%81%E0%A4%98%E0%A5%87%20%E0%A4%B8%E0%A5%80%E0%A4%9F%20%E0%A4%AC%E0%A5%81%E0%A4%95%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4"
+            target="_blank" rel="noopener noreferrer" class="mobile-action-btn whatsapp-action">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span data-i18n="mob_wa">WhatsApp</span>
+        </a>
+        <a href="#booking" class="mobile-action-btn book-action">
+            <i class="fa-solid fa-chair"></i>
+            <span data-i18n="mob_book">सीट बुकिंग</span>
+        </a>
+        <a href="https://maps.google.com/?q=Uruwa+Meja+Prayagraj" target="_blank" rel="noopener noreferrer"
+            class="mobile-action-btn map-action">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span data-i18n="mob_map">रास्ता देखें</span>
+        </a>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toastNotification" class="toast-notification"></div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
