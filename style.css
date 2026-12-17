@@ -67,10 +67,14 @@ body {
     background-color: var(--bg-main);
     color: var(--text-primary);
     line-height: 1.6;
-    overflow-x: hidden;
+    overflow-x: clip;
     width: 100%;
     padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px));
     /* Space for mobile sticky bottom bar */
+}
+
+section[id] {
+    scroll-margin-top: 76px;
 }
 
 @media (min-width: 992px) {
@@ -2060,7 +2064,7 @@ img {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     padding: 0.4rem 0.2rem calc(0.4rem + env(safe-area-inset-bottom, 0px));
-    z-index: 999;
+    z-index: 1010;
     box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.08);
 }
 
@@ -2077,9 +2081,13 @@ img {
     justify-content: center;
     gap: 0.15rem;
     padding: 0.3rem 0.1rem;
+    width: 100%;
+    min-height: 48px;
     font-size: 0.72rem;
     font-weight: 700;
     color: var(--text-secondary);
+    touch-action: manipulation;
+    cursor: pointer;
 }
 
 .mobile-action-btn i {
@@ -2124,9 +2132,11 @@ img {
     font-size: 0.88rem;
     font-weight: 600;
     z-index: 1050;
-    transform: translateY(150%);
+    transform: translateY(200%);
     opacity: 0;
-    transition: transform 0.3s ease, opacity 0.3s ease;
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
     border-left: 4px solid var(--accent-gold-light);
     text-align: center;
 }
@@ -2141,6 +2151,7 @@ img {
 .toast-notification.show {
     transform: translateY(0);
     opacity: 1;
+    visibility: visible;
 }
 
 /* ==========================================================================
